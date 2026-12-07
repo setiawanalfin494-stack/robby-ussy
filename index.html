@@ -4,22 +4,31 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>The Wedding of Robby & Ussy</title>
-  <meta name="description" content="Sabtu, 26 Desember 2026 • Klik untuk membuka undangan digital">
+  <meta name="description" content="Sabtu, 26 Desember 2026 • Kepada Yth. Bapak/Ibu/Saudara/i">
   
-  <!-- Kartu Pratinjau WhatsApp & Instagram -->
+  <!-- Kartu Pratinjau WhatsApp HP/Laptop & Instagram -->
   <meta property="og:title" content="The Wedding of Robby & Ussy">
   <meta property="og:description" content="Sabtu, 26 Desember 2026 • Kepada Yth. Bapak/Ibu/Saudara/i">
-  <meta property="og:image" content="https://setiawanalfin494-stack.github.io/robby-ussy/DSC01429.JPG">
+  <meta property="og:image" content="https://setiawanalfin494-stack.github.io/robby-ussy/cover.jpg">
+  <meta property="og:image:secure_url" content="https://setiawanalfin494-stack.github.io/robby-ussy/cover.jpg">
   <meta property="og:image:type" content="image/jpeg">
+  <meta property="og:image:width" content="683">
+  <meta property="og:image:height" content="1024">
+  <meta property="og:url" content="https://setiawanalfin494-stack.github.io/robby-ussy/">
   <meta property="og:type" content="website">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:image" content="https://setiawanalfin494-stack.github.io/robby-ussy/DSC01429.JPG">
+  <meta name="twitter:image" content="https://setiawanalfin494-stack.github.io/robby-ussy/cover.jpg">
 </head>
-<body style="background-color:#141312;color:#F2ECE1;font-family:sans-serif;display:flex;align-items:center;justify-content:center;height:100vh;margin:0;">
-  <p style="font-size:14px;letter-spacing:1px;">Membuka undangan Robby &amp; Ussy...</p>
+<body style="background-color:#141312;color:#F2ECE1;font-family:sans-serif;display:flex;flex-direction:column;align-items:center;justify-content:center;height:100vh;margin:0;text-align:center;padding:20px;">
+  <p style="font-size:14px;letter-spacing:1px;margin-bottom:16px;">Membuka undangan Robby &amp; Ussy...</p>
+  <a id="manualLink" href="https://script.google.com/macros/s/AKfycbxF_Y7ZQ8uu228jMOhsAtMFI4g8bGs2lC96Uejf4qJR6pcGXrBW2D6QPijVy0DfgRc_/exec" style="display:none;padding:12px 24px;background:#B08D57;color:#fff;text-decoration:none;border-radius:8px;font-size:13px;">Buka Undangan di Browser</a>
   <script>
-    const params = window.location.search;
-    window.location.replace("https://script.google.com/macros/s/AKfycbxF_Y7ZQ8uu228jMOhsAtMFI4g8bGs2lC96Uejf4qJR6pcGXrBW2D6QPijVy0DfgRc_/exec" + params);
+    const target = "https://script.google.com/macros/s/AKfycbxF_Y7ZQ8uu228jMOhsAtMFI4g8bGs2lC96Uejf4qJR6pcGXrBW2D6QPijVy0DfgRc_/exec" + window.location.search;
+    document.getElementById('manualLink').href = target;
+    if (/Instagram/i.test(navigator.userAgent)) {
+      document.getElementById('manualLink').style.display = 'inline-block';
+    }
+    window.location.replace(target);
   </script>
 </body>
 </html>
